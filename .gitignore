@@ -7,3 +7,5 @@ __pycache__/
 .DS_Store
 *.sr
 reports/
+.pio/allure-results/
+allure-report/
